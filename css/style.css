@@ -4,3 +4,37 @@
     margin: 0;
     box-sizing: border-box;
 }
+@import url('https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&display=swap');
+:root {
+
+    font-size: 16px;
+
+    /*Farben*/
+    --bg-color: #F7F7F7;
+    --text-color: #000000;
+    --text-color-light: #1D1D1D;
+
+    /*Spaceing*/
+    --ga-large: 2rem;
+    --ga-medium: 1rem;
+    --ga-small: 0.5rem;
+
+    /*Fonts*/
+    --title: 600 6rem/120% 'Fustat', sans-serif;
+    --zwischentitel: 600 2rem/120% 'Fustat', sans-serif;
+    --grundtext: 400 1rem/120% 'Fustat', sans-serif;
+}
+[data-theme="dark"] {
+    --bg-color: #1C1C1C;
+    --text-color: #FFFFFF;
+    --text-color-light: #D7D7D7;
+}
+/*LETS GO----------------------------------------------------*/
+body {
+    display: flex;
+    background-color: var(--bg-color);
+    font-family: sans-serif;
+    color: var(--text-color);
+    flex-direction: column;
+    min-height: 100vh;
+}
