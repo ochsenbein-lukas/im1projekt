@@ -1,10 +1,10 @@
 /*CSS RESET*/
+@import url('https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&display=swap');
 * {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
 }
-@import url('https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&display=swap');
 :root {
 
     font-size: 16px;
@@ -20,7 +20,7 @@
     --ga-small: 0.5rem;
 
     /*Fonts*/
-    --title: 600 6rem/120% 'Fustat', sans-serif;
+    --title: 700 6rem/120% 'Fustat', sans-serif;
     --zwischentitel: 600 2rem/120% 'Fustat', sans-serif;
     --grundtext: 400 1rem/120% 'Fustat', sans-serif;
 }
@@ -37,4 +37,103 @@ body {
     color: var(--text-color);
     flex-direction: column;
     min-height: 100vh;
+    padding: 40px 20px;
+}
+.main-navigation, footer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.main-navigation a{
+    font: var(--grundtext);
+    color: var(--text-color);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 1.2rem;
+}
+.main-navigation :nth-child(2){
+    margin-left: auto;
+    margin-right: 20px;
+}
+/*Darkmode Button*/
+.darstellungs-modus{
+    display: block;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+
+    background-color: blue;
+    height: 42px;
+    width: 42px;
+}
+h1, h2{
+    font: var(--title);
+}
+h3{
+    font: var(--zwischentitel);
+}
+/*Footer*/
+footer a, footer p{
+  color: var(--text-color-light);
+    text-decoration: none;
+}
+/*HOME______________________________________________________________________*/
+/*Header IMG*/
+header{
+   display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100vh;
+}
+.home-hero-img{
+height: 700px;
+   align-self: center;
+    flex-shrink: 0;
+}
+/*SECTIONE UNO*/
+.pflaster{
+    margin-top: 80vh;
+    height: 100vh;
+    width: 100%;
+    background-image: url("../img/bsetzistein_top.png");
+    background-size: 100px 100px;
+    background-repeat: space;
+}
+.sec-4C-Grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--ga-medium);
+    grid-template-rows: auto auto;
+}
+#h-sec-uno h2{
+    grid-column: 1 / 4;
+}
+#h-sec-uno p{
+    grid-column: 2;
+    grid-row: 2;
+}
+#h-sec-due h2{
+    grid-column: 2/ 5;
+    grid-row: 1;
+}
+article {
+    background-color: none;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+article :nth-child(n){
+    margin-bottom: var(--ga-large);
+}
+article img {
+    width: 100%;
+}
+.card-container{
+    grid-column: 2 / 5;
+    display: grid;
+    grid-template: auto / repeat(3, 1fr);
+    gap: var(--ga-medium);
 }
